@@ -1,0 +1,215 @@
+/* ======================
+   RESET
+====================== */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #f6f2f2;
+    font-family: "Montserrat", sans-serif;
+    color: #2b2b2b;
+    line-height: 1.4;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* ======================
+   LAYOUT
+====================== */
+
+.page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 0 12px;
+}
+
+
+/* ======================
+   HERO
+====================== */
+
+.hero {
+    padding: 64px 0 40px;
+    text-align: center;
+}
+
+.hero__title {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 32px;
+    font-weight: 300;
+    line-height: 100%;
+    letter-spacing: 0.5px;
+    color: #5a0f1c;
+    /* бордовый */
+    margin-bottom: 12px;
+}
+
+.hero__subtitle {
+    font-size: 14px;
+    color: #6B5D5A;
+}
+
+
+/* ======================
+   CERTIFICATES
+====================== */
+
+.certificates {
+    padding-bottom: 32px;
+}
+
+.certificates__list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+
+/* ======================
+   CARD
+====================== */
+
+.card {
+    background: #5a0f1c;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: row;
+    color: #ece8e5;
+    min-height: 240px;
+    height: fit-content;
+}
+
+.card-left {
+    padding: 16px;
+    flex: 0 0 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    /* gap: 40px; */
+}
+
+.card-right {
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    flex: 1 1 100%;
+}
+
+.card-right--alina {
+    background-image: url('assets/alina.JPG');
+}
+
+.card-right--irina {
+    background-image: url('assets/irina.webp');
+}
+.card-right--anya {
+    background-image: url('assets/anya.jpg');
+}
+
+
+.card__header {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.card__name {
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.card__role {
+    font-size: 12px;
+    font-style: italic;
+}
+
+.card__body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: left;
+    gap: 20px;
+}
+
+.card__discount {
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.card__button {
+    border: 1px solid #ece8e5;
+    width: fit-content;
+    padding: 8px 12px;
+    border-radius: 50px;
+    font-size: 12px;
+    font-style: italic;
+    transition: 0.2s ease;
+}
+
+.card__button:active {
+    transform: scale(0.98);
+}
+
+.card__footer {
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* ======================
+   NOTE
+====================== */
+
+.note {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: auto;
+    padding: 0px 0 48px;
+    text-align: center;
+}
+
+.note__title{
+    color: #5a0f1c;
+    font-weight: 600;
+}
+
+.note__text {
+    font-size: 14px;
+    color: #6B5D5A;
+
+}
+
+
+/* ======================
+   DESKTOP ENHANCE
+====================== */
+
+@media (min-width: 768px) {
+    .certificates__list {
+        gap: 20px;
+    }
+
+    .card-left {
+        padding: 24px;
+    }
+}
